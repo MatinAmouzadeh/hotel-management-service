@@ -2,6 +2,10 @@
 
 **[فارسی](#معرفی-پروژه) · [English](#project-overview)**
 
+> دو اتاق، دو شب، یک رزرو: در نسخهٔ Spring Boot، ثبت رزرو، تغییر وضعیت اتاق‌ها و ایجاد پرداختِ در انتظار در یک تراکنش انجام می‌شود.
+>
+> Two rooms, two nights, one reservation: the Spring Boot version records the reservation, updates room status, and creates a pending payment in one transaction. [Design notes](./springboot-version/docs/analysis-design/)
+
 | نسخه / Version | نقطهٔ شروع / Start here |
 | --- | --- |
 | فایل‌محور / File-based | [file-based-version/](./file-based-version/) · JavaFX and file storage |
@@ -101,17 +105,16 @@ hotel-management-service/
 
 برای اجرای نسخه Spring Boot:
 
-1. وارد پوشه `springboot-version` شوید.
-2. پروژه را در IDE موردنظر خود باز کنید.
-3. تنظیمات پایگاه داده را در فایل مربوط به تنظیمات پروژه، مانند `application.properties` یا `application.yml`، بررسی و کامل کنید.
-4. پایگاه داده موردنیاز را ایجاد کنید.
-5. پروژه را با Maven یا از طریق IDE اجرا کنید.
-
-نمونه اجرای پروژه با Maven:
+1. JDK 17 و MySQL را آماده کنید.
+2. برای ساخت پایگاه داده و تنظیم اتصال، [راهنمای نسخهٔ Spring Boot](./springboot-version/src/README.md) و [تنظیمات برنامه](./springboot-version/src/src/main/resources/application.properties) را ببینید.
+3. از ریشهٔ مخزن به پوشهٔ دارای `pom.xml` بروید و Maven Wrapper را اجرا کنید:
 
 ```bash
-mvn spring-boot:run
+cd springboot-version/src
+./mvnw spring-boot:run
 ```
+
+در Windows از همان پوشه، `mvnw.cmd spring-boot:run` را اجرا کنید.
 
 ## قابلیت‌های اصلی سیستم
 
@@ -244,17 +247,16 @@ To run the file-based version:
 
 To run the Spring Boot version:
 
-1. Go to the `springboot-version` directory.
-2. Open the project in your preferred IDE.
-3. Check and complete the database configuration in a file such as `application.properties` or `application.yml`.
-4. Create the required database.
-5. Run the project using Maven or directly from your IDE.
-
-Example command using Maven:
+1. Have JDK 17 and MySQL available.
+2. Follow the [Spring Boot setup guide](./springboot-version/src/README.md) and check the [application settings](./springboot-version/src/src/main/resources/application.properties) for database configuration.
+3. From the repository root, enter the directory containing `pom.xml` and run the Maven Wrapper:
 
 ```bash
-mvn spring-boot:run
+cd springboot-version/src
+./mvnw spring-boot:run
 ```
+
+On Windows, run `mvnw.cmd spring-boot:run` from that same directory.
 
 ## Main Features
 
