@@ -1,5 +1,12 @@
 # Hotel Management Service
 
+**[فارسی](#معرفی-پروژه) · [English](#project-overview)**
+
+| نسخه / Version | نقطهٔ شروع / Start here |
+| --- | --- |
+| فایل‌محور / File-based | [file-based-version/](./file-based-version/) · JavaFX and file storage |
+| وب / Web API | [springboot-version/](./springboot-version/) · Spring Boot and MySQL; [Maven project](./springboot-version/src/pom.xml) |
+
 ## معرفی پروژه
 
 پروژه **Hotel Management Service** یک سیستم مدیریت هتل است که با زبان **Java** پیاده‌سازی شده و هدف آن مدیریت بخش‌های اصلی یک هتل مانند اتاق‌ها، مهمان‌ها و رزروها است.
