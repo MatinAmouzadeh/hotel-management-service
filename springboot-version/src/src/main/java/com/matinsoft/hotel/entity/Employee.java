@@ -1,5 +1,7 @@
 package com.matinsoft.hotel.entity;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -25,6 +27,7 @@ public class Employee {
 	@Column(name = "Username")
 	private String username;
 
+	@JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
 	@Column(name = "Password")
 	private String password;
 
@@ -101,7 +104,7 @@ public class Employee {
 	@Override
 	public String toString() {
 		return "Employee [employeeID=" + employeeID + ", firstName=" + firstName + ", lastName=" + lastName
-				+ ", username=" + username + ", password=" + password + ", role=" + role + "]";
+				+ ", username=" + username + ", role=" + role + "]";
 	}
 
 }
