@@ -29,7 +29,18 @@
 
 ---
 
-## فایل‌ها و پوشه‌های پروژه
+## فایل‌های موجود در مخزن
+
+| سند ثبت‌شده | مسیر |
+| --- | --- |
+| راهنمای پروژه | [PDF](./Project_Guideline.pdf) |
+| شناخت سیستم موجود | [PDF](./Existing_System_Introduction.pdf) |
+| مدل دامنه اولیه | [PDF](./Initial_Domain_Model.pdf) · [فایل مدل](./Initial_Domain_Model.eapx) |
+| نمودار زمینه | [PDF](./Context_Diagram.pdf) · [فایل مدل](./Context_Diagram.eapx) |
+
+## ساختار هدف فایل‌ها و پوشه‌های پروژه
+
+جدول زیر ساختار پیشنهادی برای نسخه سوم است، نه فهرست فایل‌هایی که اکنون در GitHub موجودند.
 
 | No. | File / Folder Name | Description |
 | --: | --- | --- |
@@ -46,7 +57,9 @@
 
 ---
 
-## وضعیت مستندات اصلی
+## وضعیت ثبت و بازبینی مستندات
+
+وضعیت‌های زیر بازتاب گزارش‌های تحلیلی قبلی هستند. تنها فایل‌های جدول بالا در این پوشه ثبت شده‌اند؛ سایر اسناد و ادعاهای تکمیل باید پیش از V3 بازبینی و در مخزن ثبت شوند.
 
 | Document | Current Status |
 | --- | --- |
@@ -97,7 +110,7 @@
 - فرایندهای مربوط به حساب کاربری مانند ورود، خروج، تغییر رمز عبور، بازیابی رمز عبور و بازنشانی رمز عبور پس از بررسی هماهنگی بین Process List، Requirements، Actor List و Use Case Model اضافه شده‌اند.
 - برخی دپارتمان‌های خارجی در Context Diagram نمایش داده شده‌اند، زیرا با HMIS تعامل دارند؛ حتی اگر در نسخه فعلی به عنوان زیرسیستم داخلی پیاده‌سازی نشده باشند.
 - این مستندات در حال تکمیل هستند و ممکن است در نسخه‌های بعدی پروژه به‌روزرسانی شوند.
-- این بخش به عنوان پایه تحلیلی و طراحی برای تکمیل نسخه Spring Boot و توسعه Hotel Management System V3 استفاده خواهد شد.
+- این بخش مبنای بازطراحی نسخه سوم خواهد بود؛ توسعه V3 پس از تکمیل پروژه تیمی فعلی آغاز می‌شود. V3 هنوز پیاده‌سازی نشده است.
 
 ---
 
@@ -132,7 +145,18 @@ File and folder names are written in English according to the project guideline.
 
 ---
 
-## Project Files
+## Files currently committed
+
+| Document | File |
+| --- | --- |
+| Project guideline | [PDF](./Project_Guideline.pdf) |
+| Existing system introduction | [PDF](./Existing_System_Introduction.pdf) |
+| Initial domain model | [PDF](./Initial_Domain_Model.pdf) · [model file](./Initial_Domain_Model.eapx) |
+| Context diagram | [PDF](./Context_Diagram.pdf) · [model file](./Context_Diagram.eapx) |
+
+## Planned project files
+
+The table below is the intended documentation structure for V3, not an inventory of files already committed.
 
 | No. | File / Folder Name | Description |
 | --: | --- | --- |
@@ -149,7 +173,9 @@ File and folder names are written in English according to the project guideline.
 
 ---
 
-## Main Documents Completed
+## Historical document status and pending verification
+
+These statuses record the earlier analysis checklist. Only the files shown in the committed-files table above are currently present in this folder; the other deliverables and their completion claims must be reviewed and committed before V3.
 
 | Document | Current Status |
 | --- | --- |
@@ -200,4 +226,4 @@ File and folder names are written in English according to the project guideline.
 - User account processes such as login, logout, password change, password recovery, and password reset were added after reviewing the consistency between Process List, Requirements, Actor List, and Use Case Model.
 - Some external departments are shown in the Context Diagram because they interact with HMIS, even if they are not implemented as internal subsystems in the current iteration.
 - These documents are still being improved and may be updated in future versions of the project.
-- This documentation section will be used as the analysis and design foundation for completing the Spring Boot version and developing Hotel Management System V3.
+- This documentation is the analysis foundation for the planned V3 redesign, scheduled after the current team project. V3 has not yet been implemented.
