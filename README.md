@@ -10,6 +10,9 @@
 | --- | --- |
 | فایل‌محور / File-based | [file-based-version/](./file-based-version/) · JavaFX and file storage |
 | وب / Web API | [springboot-version/](./springboot-version/) · Spring Boot and MySQL; [Maven project](./springboot-version/src/pom.xml) |
+| V3 · برنامهٔ آینده / Planned | بازطراحی تحلیلی و معماری فراتر از CRUD / Analysis-driven redesign beyond CRUD; [design documents](./springboot-version/docs/analysis-design/) |
+
+**وضعیت / Status:** دو نسخهٔ اجرایی آموزشی در مخزن موجودند؛ V3 هنوز پیاده‌سازی نشده و پس از تکمیل پروژهٔ تیمی فعلی دنبال می‌شود. Neither existing version is presented as production-ready. V3 is a planned redesign, not an implemented release; it will follow the current team project.
 
 ## معرفی پروژه
 
